@@ -10,6 +10,9 @@ IGNORED_REPRESENTATION_CLASSES = [
     "WGS84GeodeticRepresentation",
     "WGS72GeodeticRepresentation",
     "GRS80GeodeticRepresentation",
+    "CylindricalPhysicalDifferential",
+    "PhysicsSphericalPhysicalDifferential",
+    "SphericalPhysicalDifferential",
 ]
 
 REPRESENTATION_CLASSES = [

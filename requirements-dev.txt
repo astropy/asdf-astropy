@@ -3,6 +3,11 @@ git+https://github.com/asdf-format/asdf-standard.git
 git+https://github.com/asdf-format/asdf-transform-schemas
 git+https://github.com/asdf-format/asdf-coordinates-schemas
 
+--extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple
 numpy>=0.0.dev0
 
+--extra-index-url https://pypi.anaconda.org/astropy/simple
+astropy>=0.0.dev0
+
+git+https://github.com/spacetelescope/gwcs.git
 git+https://github.com/pytest-dev/pytest
