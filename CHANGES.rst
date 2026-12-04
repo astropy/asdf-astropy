@@ -1,4 +1,4 @@
-0.12.0 (unreleased)
+0.12.0 (2026-12-04)
 -------------------
 
 - Fix model parameter bounds with limits that are all zero or ``None``
